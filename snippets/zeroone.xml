@@ -10,8 +10,12 @@
           fetch="https://gitlab.com/"
           revision="seventeen" />
 
-  <!-- ZeroOne's own apps -->
+  <!-- ZeroOne's own apps. A device opts in to ZeroEngine (zeroengine.mk, BoardConfig.mk) and
+       LunarisDolby (PRODUCT_PACKAGES) from its own tree; Zero Launcher (packages/apps/Launcher3,
+       default.xml) through zerolauncher.mk. -->
   <project path="packages/apps/ZeroOneHub" name="ZeroOne-OS/android_packages_apps_ZeroOneHub" remote="github" revision="refs/heads/zero-17" />
+  <project path="packages/apps/ZeroEngine" name="ZeroOne-OS/android_packages_apps_ZeroEngine" remote="github" revision="refs/heads/zero-17" />
+  <project path="packages/apps/LunarisDolby" name="ZeroOne-OS/android_packages_apps_LunarisDolby" remote="github" revision="refs/heads/zero-17" />
 
   <!-- Apps from their original authors (cloned into ZeroOne-OS) -->
   <project path="packages/apps/LMOFreeform" name="ZeroOne-OS/android_packages_apps_LMOFreeform" remote="github" revision="refs/heads/zero-17" />
