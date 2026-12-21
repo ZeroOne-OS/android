@@ -16,6 +16,7 @@
   <project path="packages/apps/ZeroOneHub" name="ZeroOne-OS/android_packages_apps_ZeroOneHub" remote="github" revision="refs/heads/zero-17" />
   <project path="packages/apps/ZeroEngine" name="ZeroOne-OS/android_packages_apps_ZeroEngine" remote="github" revision="refs/heads/zero-17" />
   <project path="packages/apps/ZeroDolby" name="ZeroOne-OS/android_packages_apps_ZeroDolby" remote="github" revision="refs/heads/zero-17" />
+  <project path="packages/apps/ZeroLog" name="ZeroOne-OS/android_packages_apps_ZeroLog" remote="github" revision="refs/heads/zero-17" />
 
   <!-- Apps from their original authors (cloned into ZeroOne-OS) -->
   <project path="packages/apps/LMOFreeform" name="ZeroOne-OS/android_packages_apps_LMOFreeform" remote="github" revision="refs/heads/zero-17" />
