@@ -26,7 +26,6 @@
   <project path="external/unrar" name="LineageOS/android_external_unrar" revision="lineage-24.0" />
   <project path="external/vim" name="LineageOS/android_external_vim" revision="lineage-24.0" />
   <project path="hardware/lineage/compat" name="LineageOS/android_hardware_lineage_compat" revision="060a48bf3c95ba747cb526b34174e01fe7ee7fbc" upstream="refs/changes/38/522738/3" dest-branch="lineage-24.0" />
-  <project path="hardware/lineage/wfd" name="LineageOS/android_hardware_lineage_wfd" />
   <project path="hardware/lineage/generic-ims" name="LineageOS/android_hardware_lineage_generic-ims" revision="lineage-24.0" />
   <project path="hardware/lineage/interfaces" name="ZeroOne-OS/android_hardware_lineage_interfaces" revision="refs/heads/zero-17-q2" />
   <project path="lineage-sdk" name="ZeroOne-OS/android_lineage-sdk" revision="refs/heads/zero-17-q2" />
