@@ -15,7 +15,7 @@ Branches
 | `zero-17-q2` | Android 17 QPR2, LineageOS 24.2 | Default. New work goes here. |
 | `zero-17` | Android 17, LineageOS 24.0 | The earlier Android 17 source. |
 
-A few shared repositories have only a `zero-17` branch, and the `zero-17-q2` manifest uses it for them. You don't need to change anything for this.
+Every ZeroOne repository in the `zero-17-q2` manifest is on its `zero-17-q2` branch.
 
 Get the source
 --------------
