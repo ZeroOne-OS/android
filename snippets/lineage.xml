@@ -2,7 +2,7 @@
 <manifest>
 
   <!-- LineageOS additions -->
-  <project path="android" name="LineageOS/android" revision="94971e3daac9078a6b73fd2322bfd7ec0171b0a4" upstream="refs/changes/07/523607/2" dest-branch="lineage-24.2" />
+  <project path="android" name="LineageOS/android" />
   <project path="device/lineage/atv" name="LineageOS/android_device_lineage_atv" revision="lineage-24.0" />
   <project path="device/lineage/car" name="LineageOS/android_device_lineage_car" revision="lineage-24.0" />
   <project path="device/lineage/handheld" name="LineageOS/android_device_lineage_handheld" revision="lineage-24.0" />
@@ -29,6 +29,7 @@
   <project path="hardware/lineage/compat" name="LineageOS/android_hardware_lineage_compat" revision="905f12d597192d70e82074063d36805b48cde385" upstream="refs/changes/38/522738/4" dest-branch="lineage-24.0" />
   <project path="hardware/lineage/generic-ims" name="LineageOS/android_hardware_lineage_generic-ims" revision="lineage-24.0" />
   <project path="hardware/lineage/interfaces" name="ZeroOne-OS/android_hardware_lineage_interfaces" revision="refs/heads/zero-17-q2" />
+  <project path="hardware/lineage/wfd" name="LineageOS/android_hardware_lineage_wfd" />
   <project path="lineage-sdk" name="ZeroOne-OS/android_lineage-sdk" revision="refs/heads/zero-17-q2" />
   <project path="packages/apps/Aperture" name="LineageOS/android_packages_apps_Aperture" revision="lineage-24.0" />
   <project path="packages/apps/AudioFX" name="LineageOS/android_packages_apps_AudioFX" revision="lineage-24.0" />
@@ -65,13 +66,13 @@
 
   <!-- Legacy AOSP additions -->
   <project path="external/tinyxml" name="platform/external/tinyxml" groups="pdk" remote="aosp" revision="refs/tags/android-11.0.0_r46" />
-  <project path="hardware/google/pixel" name="LineageOS/android_hardware_google_pixel" revision="8d1e82994d87c7be4d84aaf69e64a16d111d3bdf" upstream="refs/changes/10/522610/2" dest-branch="lineage-24.2" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" />
+  <project path="hardware/google/pixel" name="LineageOS/android_hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" />
   <project path="hardware/google/pixel-sepolicy" name="LineageOS/android_hardware_google_pixel-sepolicy" groups="generic_fs,pixel,pdk-desktop" />
   <project path="hardware/knowles/athletico/sound_trigger_hal" name="LineageOS/android_hardware_knowles_athletico_sound_trigger_hal" groups="coral" revision="lineage-24.0" />
   <project path="hardware/qcom/sm7250/display" name="LineageOS/android_hardware_qcom_sm7250_display" groups="qcom,qcom_sm7250" revision="lineage-24.0" />
-  <project path="hardware/qcom/sm7250/gps" name="LineageOS/android_hardware_qcom_sm7250_gps" revision="334dcb0d165e20e24eccc5d42d2c8d4c19ea60c0" upstream="refs/changes/35/522735/1" dest-branch="lineage-24.0" groups="qcom,qcom_sm7250" />
+  <project path="hardware/qcom/sm7250/gps" name="LineageOS/android_hardware_qcom_sm7250_gps" revision="lineage-24.0" groups="qcom,qcom_sm7250" />
   <project path="hardware/qcom/sm8150/display" name="LineageOS/android_hardware_qcom_sm8150_display" groups="qcom,qcom_sm8150" revision="lineage-24.0" />
-  <project path="hardware/qcom/sm8150/gps" name="LineageOS/android_hardware_qcom_sm8150_gps" revision="d79a0b538096a0870c39124e26878226eafce989" upstream="refs/changes/36/522736/1" dest-branch="lineage-24.0" groups="qcom,qcom_sm8150" />
+  <project path="hardware/qcom/sm8150/gps" name="LineageOS/android_hardware_qcom_sm8150_gps" revision="lineage-24.0" groups="qcom,qcom_sm8150" />
 
   <!-- Inline kernel build -->
   <project path="prebuilts/clang/kernel/linux-x86/clang-r416183b" name="LineageOS/android_prebuilts_clang_kernel_linux-x86_clang-r416183b" clone-depth="1" revision="lineage-20.0" />
@@ -140,21 +141,21 @@
   <project path="hardware/qcom-caf/sm8550/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" groups="qcom" revision="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" groups="qcom,kailua-audio" revision="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" groups="qcom,kailua-audio" revision="lineage-24.0-caf-sm8550" />
-  <project path="hardware/qcom-caf/sm8550/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" revision="7ef346f2c8f0e19765f5561bfd75e1f83dc7f497" upstream="refs/changes/75/520775/1" dest-branch="lineage-24.0-caf-sm8550" groups="qcom,kailua-vendor" />
+  <project path="hardware/qcom-caf/sm8550/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" revision="lineage-24.0-caf-sm8550" groups="qcom,kailua-vendor" />
   <project path="hardware/qcom-caf/sm8550/dataipa" name="LineageOS/android_vendor_qcom_opensource_dataipa" groups="qcom,kailua-vendor" revision="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/display" name="LineageOS/android_hardware_qcom_display" groups="qcom" revision="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8650/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" groups="qcom,lanai-audio" revision="lineage-24.0-caf-sm8650" />
   <project path="hardware/qcom-caf/sm8650/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" groups="qcom" revision="lineage-24.0-caf-sm8650" />
   <project path="hardware/qcom-caf/sm8650/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" groups="qcom,lanai-audio" revision="lineage-24.0-caf-sm8650" />
   <project path="hardware/qcom-caf/sm8650/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" groups="qcom,lanai-audio" revision="lineage-24.0-caf-sm8650" />
-  <project path="hardware/qcom-caf/sm8650/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" revision="4d9e992d69e7d306caaf2f10420dc41d3463be97" upstream="refs/changes/74/520774/1" dest-branch="lineage-24.0-caf-sm8650" groups="qcom,lanai-vendor" />
+  <project path="hardware/qcom-caf/sm8650/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" revision="lineage-24.0-caf-sm8650" groups="qcom,lanai-vendor" />
   <project path="hardware/qcom-caf/sm8650/dataipa" name="LineageOS/android_vendor_qcom_opensource_dataipa" groups="qcom,lanai-vendor" revision="lineage-24.0-caf-sm8650" />
   <project path="hardware/qcom-caf/sm8650/display" name="LineageOS/android_hardware_qcom_display" groups="qcom" revision="lineage-24.0-caf-sm8650" />
   <project path="hardware/qcom-caf/sm8750/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" groups="qcom,pakala-audio" revision="lineage-24.0-caf-sm8750" />
   <project path="hardware/qcom-caf/sm8750/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" groups="qcom" revision="lineage-24.0-caf-sm8750" />
   <project path="hardware/qcom-caf/sm8750/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" groups="qcom,pakala-audio" revision="lineage-24.0-caf-sm8750" />
   <project path="hardware/qcom-caf/sm8750/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" groups="qcom,pakala-audio" revision="lineage-24.0-caf-sm8750" />
-  <project path="hardware/qcom-caf/sm8750/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" revision="73cdd4c492f4305c24b4e4689eb330773a7bdf15" upstream="refs/changes/73/520773/1" dest-branch="lineage-24.0-caf-sm8750" groups="qcom,pakala-vendor" />
+  <project path="hardware/qcom-caf/sm8750/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" revision="lineage-24.0-caf-sm8750" groups="qcom,pakala-vendor" />
   <project path="hardware/qcom-caf/sm8750/dataipa" name="LineageOS/android_vendor_qcom_opensource_dataipa" groups="qcom,pakala-vendor" revision="lineage-24.0-caf-sm8750" />
   <project path="hardware/qcom-caf/sm8750/display/core" name="LineageOS/android_vendor_qcom_opensource_display-core" revision="04b728268715812475a5fcbcfa1439323bbe4745" upstream="refs/changes/43/522743/1" dest-branch="lineage-24.0-caf-sm8750" groups="qcom" />
   <project path="hardware/qcom-caf/sm8750/display/hal" name="LineageOS/android_hardware_qcom_display" revision="1434807ca08e935edac3381eec089b3cf7a0d24b" upstream="refs/changes/37/522737/1" dest-branch="lineage-24.0-caf-sm8750" groups="qcom" />
@@ -183,10 +184,10 @@
   <project path="vendor/qcom/opensource/commonsys/fm" name="LineageOS/android_vendor_qcom_opensource_fm-commonsys" groups="qcom,qssi" revision="lineage-24.0" />
   <project path="vendor/qcom/opensource/commonsys/wfd" name="LineageOS/android_vendor_qcom_opensource_wfd-commonsys" groups="qcom,kaanapali-video" revision="lineage-24.0" />
   <project path="vendor/qcom/opensource/core-utils-sys" name="LineageOS/android_vendor_qcom_opensource_core-utils-sys" groups="qcom,qssi" revision="lineage-24.0" />
-  <project path="vendor/qcom/opensource/core-utils-vendor" name="LineageOS/android_vendor_qcom_opensource_core-utils-vendor" revision="2a98d2c2831cd702d6e996a8caa13e91325c1311" upstream="refs/changes/25/520325/1" dest-branch="lineage-24.0" groups="qcom,kaanapali-vendor" />
+  <project path="vendor/qcom/opensource/core-utils-vendor" name="LineageOS/android_vendor_qcom_opensource_core-utils-vendor" revision="lineage-24.0" groups="qcom,kaanapali-vendor" />
   <project path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy-um" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" groups="qcom,lahaina" revision="lineage-24.0-legacy-um" />
   <project path="vendor/qcom/opensource/dataservices" name="LineageOS/android_vendor_qcom_opensource_dataservices" groups="qcom,kaanapali-vendor" revision="lineage-24.0" />
-  <project path="vendor/qcom/opensource/display" name="LineageOS/android_vendor_qcom_opensource_display" revision="daf2f716b14c8c60a097a4e86fab99ebafc40573" upstream="refs/changes/72/520772/1" dest-branch="lineage-24.0" groups="qcom" />
+  <project path="vendor/qcom/opensource/display" name="LineageOS/android_vendor_qcom_opensource_display" revision="lineage-24.0" groups="qcom" />
   <project path="vendor/qcom/opensource/healthd-ext" name="LineageOS/android_vendor_qcom_opensource_healthd-ext" groups="qcom,kaanapali-vendor" revision="lineage-24.0" />
   <project path="vendor/qcom/opensource/interfaces" name="ZeroOne-OS/android_vendor_qcom_opensource_interfaces" revision="refs/heads/zero-17-q2" groups="qcom,qssi" />
   <project path="vendor/qcom/opensource/libfmjni" name="LineageOS/android_vendor_qcom_opensource_libfmjni" groups="qcom" revision="lineage-24.0" />
