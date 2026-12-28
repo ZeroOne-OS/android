@@ -5,7 +5,7 @@ ZeroOne OS manifest
 
 This is the [repo](https://source.android.com/docs/setup/download) manifest for ZeroOne OS, an Android ROM based on [LineageOS](https://github.com/LineageOS). It lists every repository needed to build the ROM, except the ones for your device.
 
-[Download](https://zeroone-os.github.io/website/download/) · [Wiki](https://zeroone-os.github.io/website/wiki/) · [Telegram](https://t.me/onlydev_group)
+[Download](https://zeroone-os.github.io/website/download/) · [Wiki](https://zeroone-os.github.io/website/wiki/) · [Telegram](https://t.me/zerooneos_chats)
 
 Branches
 --------
