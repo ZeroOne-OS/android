@@ -34,7 +34,7 @@
   <project path="packages/apps/AudioFX" name="LineageOS/android_packages_apps_AudioFX" revision="lineage-24.0" />
   <project path="packages/apps/Backgrounds" name="LineageOS/android_packages_apps_Backgrounds" revision="lineage-24.0" />
   <project path="packages/apps/Camelot" name="LineageOS/android_packages_apps_Camelot" revision="lineage-24.0" />
-  <project path="packages/apps/Canvas" name="LineageOS/android_packages_apps_Canvas" revision="a713e087bde53158efa37adb713d25cb3ea44a14" upstream="refs/changes/18/520518/1" dest-branch="lineage-24.0" />
+  <project path="packages/apps/Canvas" name="LineageOS/android_packages_apps_Canvas" revision="lineage-24.0" />
   <project path="packages/apps/Catapult" name="LineageOS/android_packages_apps_Catapult" revision="lineage-24.0" />
   <project path="packages/apps/DeskClock" name="LineageOS/android_packages_apps_DeskClock" groups="pdk-fs" revision="lineage-24.0" />
   <project path="packages/apps/Etar" name="LineageOS/android_packages_apps_Etar" revision="lineage-24.0" />
