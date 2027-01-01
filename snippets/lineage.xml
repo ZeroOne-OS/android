@@ -173,6 +173,7 @@
   <project path="hardware/qcom-caf/thermal" name="LineageOS/android_hardware_qcom_thermal" groups="qcom,kaanapali-vendor" revision="lineage-24.0" />
   <project path="hardware/qcom-caf/thermal-legacy-um" name="LineageOS/android_hardware_qcom_thermal" groups="qcom,lanai-vendor" revision="lineage-24.0-legacy-um" />
   <project path="hardware/qcom-caf/wlan" name="LineageOS/android_hardware_qcom_wlan" revision="ffe8977f1214ca201909c8da1e31f6abcecace20" upstream="refs/changes/51/520651/1" dest-branch="lineage-24.0-caf" groups="qcom,kaanapali-wlan" />
+  <project path="system/tools/dtbtool" name="LineageOS/android_system_tools_dtbtool" revision="lineage-24.0" />
   <project path="vendor/codeaurora/telephony" name="LineageOS/android_vendor_codeaurora_telephony" groups="qcom,qssi" revision="lineage-24.0" />
   <project path="vendor/qcom/opensource/audio-hal/st-hal" name="LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal" revision="3d0785fc23bb8163a824249510a57b2b2084d355" upstream="refs/changes/94/518494/1" dest-branch="lineage-24.0" groups="qcom,lahaina" />
   <project path="vendor/qcom/opensource/audio-hal/st-hal-ar" name="LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal-ar" groups="qcom,kaanapali-audio" revision="lineage-24.0" />
